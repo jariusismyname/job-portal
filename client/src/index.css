@@ -1,0 +1,143 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+*{
+    font-family: Outfit;
+}
+
+@layer base{
+    html{
+        scroll-behavior: smooth;
+    }
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+/* Container styles to scope the rich text CSS */
+.rich-text-content {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; /* Example font stack */
+  line-height: 1.6;
+  color: #333;
+  max-width: 700px; /* Optional: Sets a readable content width */
+  margin: 0 auto; /* Centers the content if max-width is used */
+  padding: 15px;
+}
+
+/* Headings */
+.rich-text-content h1,
+.rich-text-content h2,
+.rich-text-content h3,
+.rich-text-content h4,
+.rich-text-content h5,
+.rich-text-content h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  line-height: 1.2;
+}
+
+.rich-text-content h1 { font-size: 2.2rem;    border-bottom: 2px solid #eee; padding-bottom: 0.3em; color: #111111; }
+.rich-text-content h2 { font-size: 20px; color: #222222; }
+.rich-text-content h3 { font-size: 18px; font-weight: 600; color: #333333;}
+.rich-text-content h4 { font-size: 16px; font-weight: 500; color: #444444;}
+.rich-text-content h5 { font-size: 14px; font-weight: 400; color: #555555;}
+.rich-text-content h6 { font-size: 12px; font-weight: 400; color: #666666;}
+
+
+.rich-text h1,
+.rich-text h2,
+.rich-text h3,
+.rich-text h4,
+.rich-text h5,
+.rich-text h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  line-height: 1.2;
+}
+
+.rich-text h1 { font-size: 2.2rem;    border-bottom: 2px solid #eee; padding-bottom: 0.3em; color: #111111; }
+.rich-text h2 { font-size: 20px; color: #222222; }
+.rich-text h3 { font-size: 18px; font-weight: 600; color: #333333;}
+.rich-text h4 { font-size: 16px; font-weight: 500; color: #444444;}
+.rich-text h5 { font-size: 14px; font-weight: 400; color: #555555;}
+.rich-text h6 { font-size: 12px; font-weight: 400; color: #666666;}
+/* Paragraphs */
+.rich-text-content p {
+  margin-bottom: 1em;
+}
+
+/* Links */
+.rich-text-content a {
+  color: #007bff; /* Primary link color */
+  text-decoration: none;
+  border-bottom: 1px solid #007bff;
+}
+
+.rich-text-content a:hover,
+.rich-text-content a:focus {
+  text-decoration: none;
+  border-bottom: 2px solid #0056b3;
+}
+
+/* Lists */
+.rich-text ul {
+  margin-bottom: 1em;
+  padding-left: 30px;
+  list-style-type: disc;
+}
+
+.rich-text strong{
+    font-weight: 700;
+}
+
+.rich-text ol {
+  margin-bottom: 1em;
+  padding-left: 30px;
+  list-style-type: decimal;
+}
+
+.rich-text li {
+  margin-bottom: 0.5em;
+}
+
+/* Blockquotes */
+.rich-text-content blockquote {
+  border-left: 4px solid #ccc;
+  padding-left: 1em;
+  margin: 1.5em 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* Code blocks (if applicable) */
+.rich-text-content pre {
+  background-color: #f4f4f4;
+  padding: 1em;
+  border-radius: 4px;
+  overflow-x: auto;
+}
+
+.rich-text-content code {
+  font-family: monospace;
+}
+
+/* Images (responsive styling) */
+.rich-text-content img {
+  max-width: 100%;
+  height: auto;
+  margin: 1em 0;
+  display: block;
+}
+
+/* Horizontal rules */
+.rich-text-content hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 2em 0;
+}
